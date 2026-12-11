@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meira Produções</title>
+  <meta name="description" content="Fernando Meira, programador web formado em cibersegurança.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Meira Produções">
+  <meta property="og:description" content="Fernando Meira, programador web formado em cibersegurança.">
+  <meta name="theme-color" content="#0d1018">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="largura topo-linha">
+      <a class="marca" href="#inicio"><span aria-hidden="true">&gt;_</span> Site do Meira</a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos" data-link-projetos hidden>Projetos</a>
+        <a href="#variedades">Variedades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="inicio" id="inicio">
+      <div class="largura inicio-grade">
+        <div>
+          <p class="saudacao">Olá, eu sou um programador web e estou ao seu dispor!</p>
+          <h1>Seja bem-vindo</h1>
+          <p class="chamada">Bem-vindo ao meu site, no que posso te ajudar?</p>
+          <div class="acoes">
+            <a class="botao botao-principal" href="https://wa.me/5565996330317?text=Ol%C3%A1%2C%20Fernando%21%20Vi%20seu%20site%20e%20preciso%20de%20ajuda." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="botao botao-secundario" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+
+        <div class="terminal">
+          <div class="janela-barra"><i></i><i></i><i></i><span>fernando@meira: ~</span></div>
+          <div class="terminal-corpo">
+            <p style="--i:0"><b>$</b> whoami</p>
+            <p style="--i:1">Fernando Meira</p>
+            <p style="--i:2"><b>$</b> cat perfil.txt</p>
+            <p style="--i:3">programador web</p>
+            <p style="--i:4">formado em cibersegurança</p>
+            <p style="--i:5"><b>$</b> ls servicos/</p>
+            <p style="--i:6">landing-page  sites  melhorias</p>
+            <p style="--i:7"><b>$</b> <span class="cursor"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-alt" id="sobre">
+      <div class="largura sobre-grade">
+        <figure class="foto" hidden>
+          <img src="img/perfil.jpg" alt="Foto de Fernando Meira">
+        </figure>
+        <div>
+          <h2>Sobre mim</h2>
+          <p>Olá, sou o Fernando Meira! Um desenvolvedor web integrado no Instituto Federal. Busco sempre por conhecimento na área e tento ajudar aqueles que necessitam de ajuda. Gostaria de algum serviço de front-end?</p>
+          <p>Também sou formado em cibersegurança.</p>
+          <ul class="etiquetas" aria-label="Áreas e tecnologias">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Cibersegurança</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="servicos">
+      <div class="largura">
+        <h2>Serviços</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>landing-page.html</span></div>
+            <div class="card-corpo">
+              <h3>Landing page</h3>
+              <p>Uma página focada em um produto, serviço ou evento, feita para receber contatos.</p>
+              <ul>
+                <li>Layout para celular e computador</li>
+                <li>Botão direto para o WhatsApp</li>
+                <li>Publicação do site</li>
+              </ul>
+              <a href="https://wa.me/5565996330317?text=Ol%C3%A1%2C%20Fernando%21%20Quero%20um%20or%C3%A7amento%20de%20landing%20page." target="_blank" rel="noopener">Pedir orçamento<span class="so-leitor"> de landing page</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>portfolio.css</span></div>
+            <div class="card-corpo">
+              <h3>Site institucional ou portfólio</h3>
+              <p>Para mostrar quem você é, o que oferece e como o cliente fala com você.</p>
+              <ul>
+                <li>Seções sob medida</li>
+                <li>Apresentação de serviços e contatos</li>
+                <li>Publicação do site</li>
+              </ul>
+              <a href="https://wa.me/5565996330317?text=Ol%C3%A1%2C%20Fernando%21%20Quero%20um%20or%C3%A7amento%20de%20site%20institucional%20ou%20portf%C3%B3lio." target="_blank" rel="noopener">Pedir orçamento<span class="so-leitor"> de site ou portfólio</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>melhorias.js</span></div>
+            <div class="card-corpo">
+              <h3>Melhorias em site existente</h3>
+              <p>Para um site que já está no ar, mas não funciona ou não aparece como deveria.</p>
+              <ul>
+                <li>Ajustes para celular</li>
+                <li>Correção de erros de layout</li>
+                <li>Atualização do visual</li>
+              </ul>
+              <a href="https://wa.me/5565996330317?text=Ol%C3%A1%2C%20Fernando%21%20Quero%20melhorar%20um%20site%20que%20j%C3%A1%20tenho." target="_blank" rel="noopener">Pedir orçamento<span class="so-leitor"> de melhorias</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-alt" id="projetos" hidden>
+      <div class="largura">
+        <h2>Projetos</h2>
+        <ul class="projetos" id="lista-projetos"></ul>
+      </div>
+    </section>
+
+    <section class="secao" id="variedades">
+      <div class="largura">
+        <h2 class="so-leitor">Variedades</h2>
+        <blockquote>“Sinta a dor do processo, ou a do arrependimento.”</blockquote>
+        <ul class="leituras">
+          <li>
+            <h3>Sobre programação web</h3>
+            <p>Conheça um pouco sobre a programação web.</p>
+            <a href="https://www.google.com/search?q=programa%C3%A7%C3%A3o+web+sobre" target="_blank" rel="noopener">Ler mais<span class="so-leitor"> sobre programação web</span></a>
+          </li>
+          <li>
+            <h3>Serviços de um front-end</h3>
+            <p>Veja como funcionam os serviços de um front-end.</p>
+            <a href="https://ebaconline.com.br/blog/desenvolvedor-front-end-o-que-faz" target="_blank" rel="noopener">Ler mais<span class="so-leitor"> sobre os serviços de um front-end</span></a>
+          </li>
+          <li>
+            <h3>Sobre meus serviços</h3>
+            <p>Quer saber um pouco mais sobre meus serviços?</p>
+            <a href="https://wa.me/5565996330317?text=Ol%C3%A1%2C%20Fernando%21%20Quero%20saber%20um%20pouco%20mais%20sobre%20seus%20servi%C3%A7os." target="_blank" rel="noopener">Ler mais<span class="so-leitor"> sobre meus serviços, pelo WhatsApp</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="largura">
+        <h2><a href="mailto:fmeira219@gmail.com">Fmeira219@gmail.com</a></h2>
+        <p>Para conhecer mais sobre mim, clique aqui:</p>
+        <div class="acoes">
+          <a class="botao botao-principal" href="https://www.instagram.com/meirazz_/" target="_blank" rel="noopener">Instagram</a>
+          <a class="botao botao-secundario" href="https://wa.me/5565996330317?text=Ol%C3%A1%2C%20Fernando%21%20Vi%20seu%20site%20e%20quero%20conversar." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="largura rodape-linha">
+      <span>© <span id="ano">2026</span> Meira Produções</span>
+      <button type="button" id="botao-pinguim" aria-pressed="true" hidden>Esconder pinguim</button>
+    </div>
+  </footer>
+
+  <!-- Pinguim que segue o cursor (comportamento em pinguim.js) -->
+  <div id="pinguim" class="pinguim" aria-hidden="true" hidden>
+    <span class="coracoes"><i>♥</i><i>♥</i><i>♥</i></span>
+    <svg viewBox="0 0 80 92">
+      <g class="pe pe-esq"><ellipse cx="29" cy="85" rx="11" ry="5" fill="#ffa53d"/></g>
+      <g class="pe pe-dir"><ellipse cx="51" cy="85" rx="11" ry="5" fill="#ffa53d"/></g>
+      <g class="corpo">
+        <path class="asa asa-esq" d="M18 45C7 51 5 64 9 69c6-2 11-8 13-16z" fill="#4763b8"/>
+        <path class="asa asa-dir" d="M62 45c11 6 13 19 9 24-6-2-11-8-13-16z" fill="#4763b8"/>
+        <path d="M40 8C22 8 16 25 16 47c0 25 7 37 24 37s24-12 24-37C64 25 58 8 40 8z" fill="#4763b8"/>
+        <path d="M40 24c-6-8-17-5-17 7 0 6 3 9 3 13-3 5-4 11-4 17 0 14 7 20 18 20s18-6 18-20c0-6-1-12-4-17 0-4 3-7 3-13 0-12-11-15-17-7z" fill="#f5f7fc"/>
+        <g class="olhos"><circle cx="32" cy="33" r="3.6" fill="#10131d"/><circle cx="48" cy="33" r="3.6" fill="#10131d"/></g>
+        <g class="olhos-felizes" fill="none" stroke="#10131d" stroke-width="2.8" stroke-linecap="round"><path d="M28 35q4-6 8 0"/><path d="M44 35q4-6 8 0"/></g>
+        <g class="bochechas" fill="#ff8fa3"><ellipse cx="27" cy="41" rx="4" ry="2.5"/><ellipse cx="53" cy="41" rx="4" ry="2.5"/></g>
+        <path d="M34 39q6-4 12 0l-6 7z" fill="#ffa53d"/>
+        <path d="M20 49q20 10 40 0l1 7q-21 10-42 0z" fill="#ff6b81"/>
+        <path d="M49 57l7 15 7-3-5-14z" fill="#ff6b81"/>
+        <path d="M17 31C16 -1 64 -1 63 31" fill="none" stroke="#4de3b0" stroke-width="4"/>
+        <rect x="11" y="25" width="9" height="17" rx="4.5" fill="#4de3b0"/>
+        <rect x="60" y="25" width="9" height="17" rx="4.5" fill="#4de3b0"/>
+      </g>
+    </svg>
+  </div>
+
+  <script src="projetos.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="pinguim.js" defer></script>
+</body>
+</html>
